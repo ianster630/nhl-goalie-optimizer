@@ -1,4 +1,3 @@
-```markdown
 # NHL In-Game Win Probability & Pull-the-Goalie Optimizer
 
 An interactive hockey analytics engine and web dashboard that determines the mathematically optimal time to pull the goalie in the 3rd period based on score differential, matchup-specific team strength, zone-setup delays, and 6v5 shift fatigue.
@@ -101,5 +100,3 @@ Open `http://localhost:5173` in your browser.
 ## Data Attribution
 
 Shot-by-shot event data and expected goals (`xGoal`) values are sourced from **[MoneyPuck.com](https://moneypuck.com/data.htm)**.
-
-```
