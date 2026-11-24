@@ -1,0 +1,9 @@
+# Raw MoneyPuck data files
+data/*.zip
+data/*.csv
+
+# Python & Node artifacts
+__pycache__/
+.ipynb_checkpoints/
+web/node_modules/
+web/dist/
