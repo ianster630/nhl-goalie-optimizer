@@ -103,5 +103,3 @@ Open `http://localhost:5173` in your browser.
 Shot-by-shot event data and expected goals (`xGoal`) values are sourced from **[MoneyPuck.com](https://moneypuck.com/data.htm)**.
 
 ```
-
-```
